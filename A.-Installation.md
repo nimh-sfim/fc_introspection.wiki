@@ -10,6 +10,12 @@
 
 * **nipype**: for this work, we used version 1.3.2 (to ensure functionality of the lemon pipelines)
 
+* **fsl**:  version 5.0.10
+
+* **freesurfer**:  version 5.3.0
+
+* **ANTs**: version 2.2.0
+
 # MIPAV & JIST Plugins 
 
 ## 1. Install MIPAV
