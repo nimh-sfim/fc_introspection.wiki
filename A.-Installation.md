@@ -8,7 +8,7 @@
 
   > NOTE: Download the version dated as 2014-12-12 21:44
 
-* **nipype**: 
+* **nipype**: for this work, we used version 1.3.2 (to ensure functionality of the lemon pipelines)
 
 # MIPAV & JIST Plugins 
 
