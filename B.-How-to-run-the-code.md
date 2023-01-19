@@ -19,3 +19,46 @@ You will need to set the location of the data in ```notebooks\util\basics.py```.
 * ```resources/data_info/NC_anat_info.pkl```: Dataframe with information about when anatomical data was acquired for each subject (e.g., ses-01 or ses-02). This dataframe will be used in STEP02 to generate the correct calls to the structural pipelines.
 
 Runs all cells in this notebook, check the printed outputs and ensure the three primary output files are generated in the ```resources/data_info``` folder.
+
+# STEP 2 - Run the structural pre-processing pipeline
+
+1. Create the output folder for Freesurefer
+
+```
+mkdir /data/SFIMJGC_Introspec/pdn
+mkdir /data/SFIMJGC_Introspec/pdn/Freesurfer
+```
+
+2. Run all the cells in notebook ```S01_NC_run_structural.CreateSwarm``` to generate a swarm file ```S01_NC_run_structural.SWARM.sh``` in the swarm folder.
+
+3. Submit the swarm file to the cluster
+
+```
+swarm -f /data/SFIMJGC_Introspec/2023_fc_introspection/SwarmFiles.<your_user_name>/S01_NC_run_structural.SWARM.sh -g 32 -t 32 --time 32:00:00 \
+      --logdir /data/SFIMJGC_Introspec/2023_fc_introspection/Logs.<your_user_name>/S01_NC_run_structural.logs
+```
+
+> NOTE: As part of this pipeline there is a call to Freesurfer recon-all, and to ANTs registration. This means that this step can take approx. 9 hours to run on each subject. Sit relax, and pick your favorite book or paper to read.
+
+**Description of the structural pre-processing as in Mendes et al. 2009:**
+
+_"**Structural data**. The background of the uniform T1-weighted image was removed using CBS Tools, and the masked image was used for cortical surface reconstruction using FreeSurfer’s full version of recon-all. A brain mask was created based on the FreeSurfer segmentation results. Diffeomorphic nonlinear registration as implemented in ANTs SyN algorithm was used to compute a spatial transformation between the individual’s T1-weighted image and the MNI152 1mm standard space. To remove identifying information from the structural MRI scans, a mask for defacing was created from the MP2RAGE images using CBS Tools. This mask was subsequently applied to all anatomical scans."_
+
+Once all anatomical pre-processing jobs are completed, you should check for errors. In our case, we found that anatomical preprocessing failed for 25 subjects due to reasons such as: hypersensitivity in white matter, errors in skull stripping, etc. A list of the subjects with errors can be found in ```reosources/preprocessing_notes/NC_struct_fail_list.csv```
+
+# STEP 3 - Run Functional Pre-processing in rest scans
+
+1. Run all the cells in notebook ```S02_NC_run_func_preproc.CreateSwarm``` to generate a swarm file ```S02_NC_run_func_preproc.SWARM.sh```
+
+2. Submit the swarm file to the cluster
+
+```
+swarm -f /data/SFIMJGC_Introspec/2023_fc_introspection/SwarmFiles.<your_user_name>/S02_NC_run_func_preproc.SWARM.sh -g 32 -t 32 --time 32:00:00 \
+      --logdir /data/SFIMJGC_Introspec/2023_fc_introspection/Logs.<your_user_name>/S02_NC_run_func_preproc.logs
+```
+
+> NOTE: This step uses afni, fsl and freesurfer. It takes approx. X hours to run.
+
+**Description of the functional pre-processing pipeline as in Mendes et al. 2009:**
+
+_"**Functional data.** The ﬁrst ﬁve volumes of each resting-state run were excluded. Transformation parameters for motion correction were obtained by rigid-body realignment to the ﬁrst volume of the shortened time series using FSL MCFLIRT79. The ﬁeldmap images were preprocessed using the fsl_prepare_ﬁeldmap script. A temporal mean image of the realigned time series was rigidly registered to the ﬁeldmap magnitude image using FSL FLIRT80 and unwarped using FSL FUGUE81 to estimate transformation parameters for distortion correction. The unwarped temporal mean was rigidly coregistered to the subject’s structural scan using FreeSurfer’s boundary-based registration algorithm82, yielding transformation parameters for coregistration. The spatial transformations from motion correction, distortion correction, and coregistration were then combined and applied to each volume of the original time series in a single interpolation step. The time series were masked using the brain mask created from the structural image (see above). The six motion parameters and their ﬁrst derivatives were included as nuisance regressors in a general linear model (GLM), along with regressors representing outliers as identiﬁed by Nipype’s rapidart algorithm (https://nipype.readthedocs.io/en/latest/interfaces/ generated/nipype.algorithms.rapidart.html), as well as linear and quadratic trends. To remove physiological noise from the residual time series, we followed the aCompCor approach as described by Behzadi and colleagues83. Masks of the white matter and cerebrospinal ﬂuid were created by applying FSL FAST84 to the T1-weighted image, thresholding the resulting probability images at 99%, eroding by one voxel and combining them to a single mask. Of the signal of all voxels included in this mask, the ﬁrst six principal components were included as additional regressors in a second GLM, run on the residual time series from the ﬁrst GLM. The denoised time series were temporally ﬁltered to a frequency range between 0.01 and 0.1 Hz using FSL, mean centered and variance normalized using Nitime85. The fully preprocessed time series of all for runs were temporally concatenated. To facilitate analysis in standard space, the previously derived transformation was used to project the full-length time series into MNI152 2 mm space."_
