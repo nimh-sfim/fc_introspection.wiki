@@ -57,7 +57,7 @@ swarm -f /data/SFIMJGC_Introspec/2023_fc_introspection/SwarmFiles.<your_user_nam
       --logdir /data/SFIMJGC_Introspec/2023_fc_introspection/Logs.<your_user_name>/S02_NC_run_func_preproc.logs
 ```
 
-> NOTE: This step uses afni, fsl and freesurfer. It takes approx. X hours to run.
+> NOTE: This step uses afni, fsl and freesurfer. It takes approx. 5 hours to run.
 
 **Description of the functional pre-processing pipeline as in Mendes et al. 2009:**
 
