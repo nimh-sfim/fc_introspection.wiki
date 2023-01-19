@@ -4,9 +4,7 @@
 
 * **mipav 5.4.2_amd64**: you can download MIPAV from https://mipav.cit.nih.gov/download.php . At the bottom of the page there is a section titled "Archived MIPAV Binary releases < 10.0.0". You can find the version we need there. 
 
-* **jist and jist-cruise plugin for MIPAV**: you can download them from here https://www.nitrc.org/frs/?group_id=228#
-
-  > NOTE: Download the version dated as 2014-12-12 21:44
+* **jist, jist-cruise, cbs tools for MIPAV**: you can download it from here [CBS Tools 3.0.8 + JIST-CRUISE 3.2 bundle](https://www.nitrc.org/frs/shownotes.php?release_id=3167)
 
 * **nipype**: for this work, we used version 1.3.2 (to ensure functionality of the lemon pipelines)
 
