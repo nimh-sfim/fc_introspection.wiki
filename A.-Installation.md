@@ -34,38 +34,39 @@ chmod +x ./installMIPAV_5.4.2_amd64.bin
 
 > NOTE: When asked where to install the sofware, please select ```/data/SFIMJGC_Introspec/2023_fc_introspection/sw/mipav```
 
-## 2. Install the JIST plugins in MIPAV
+## 2. Install JIST, JIST-CRUISE and CBS Tools
 
-Similarly, we need to install an older version of these plugins. They are already available at ```/data/SFIMJGC_Introspec/2023_fc_introspection/downloads/JIST/JIST-2014Dec12-03-34PM.jar```
 
 1) Open a terminal on an spersist node with graphical access (e.g., in no-machine or VNC)
+
+2) Download the JIST + CBS Tool bundle from the link provided above.
+
+3) Unzip the downloaded file into ```/data/SFIMJGC_Introspec/2023_fc_introspection/downloads/```
+
+4) Start Mipav
 
 ```
 cd /data/SFIMJGC_Introspec/2023_fc_introspection/sw/mipav
 ./mipav
 ```
 
-2) On the main MIPAV window go to Plugins --> Install Plugins
+5) On the main MIPAV window go to Plugins --> Install Plugins
 
 > NOTE: If this is your first time opening mipav, the software will tell you that the plugins folder was missing and that you need to restart MIPAV. Follow those instructions. As a result of this, MIPAV will create a folder on your home directory ```/home/<your_user_name>/mipav/```.
 
-3) On the Install Plugins window, press on Browse and in the new pop-up menus select the folder ```/data/SFIMJGC_Introspec/2023_fc_introspection/downloads/JIST``` and press ok.
+6) On the Install Plugins window, press on Browse and in the new pop-up menus select the folder ```/data/SFIMJGC_Introspec/2023_fc_introspection/downloads/``` and press ok.
 
-4) Select the ```JIST-2014Dec12-03-34PM.jar``` on the left list and press the right pointing arrow on the middle of the install plugin dialog to add it to the empty list on the right.
+4) Select the three jar files that were part of the JIST+CBS Tools bundle (namely ```JIST-CRUISE-2014Dec12-03-37PM.jar```,```CBSTools-release-3.0.8-160229.jar```, and ```external-scripts.jar```) on the left list and press the right pointing arrow on the middle of the install plugin dialog to add it to the empty list on the right.
 
 5) Press Install Plugins. This operation is quite slow and it will throw some "plugin not found" messages on the terminal. That's ok as long as by the end of the installation process, you see a new menu item named JIST on the Plugins menu from the main MIPAV window.
 
-6) Exit MIPAV
+6) Once the plugins are installed go to Plugins --> JIST --> JISTLayoutTool
 
-## 3. Install the JIST-CRUISE plugins in MIPAV
+7) On the new window that opens, go to Project --> Rebuild Library
 
-Follow the same instructions as in Step 2 (above), but this time select the file ```JIST-CRUISE-2014Dec12-03-37PM.jar``` on the plugin installation dialog box.
+8) Once this process ends, go back to the main Mipav window and close the program.
 
-Once you have install these plugins, exit MIPAV
-
-# LEMON Pre-processing Pipelines (Modified version for NIH Biowulf environment)
-
-## 1. Clone the lemon pre-processing pipelines repo locally
+# Clone the LEMON Pre-processing Pipelines (Modified version for NIH Biowulf environment)
 
 1) Open a terminal in an spersist node and create/enter target folder
 
@@ -77,6 +78,6 @@ cd /data/SFIMJGC_Introspec/2023_fc_introspection/code/
 
 ```git clone https://github.com/nimh-sfim/lsd_pipelines_nih.git```
 
-## 4. Create a local python environment based on the YAML file provided in this repository
+## 4. Create necessary local python environments
 
 [Add info here]
