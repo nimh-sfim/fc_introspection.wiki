@@ -1,8 +1,8 @@
 # Required Packages
 
-* **lemon_pipelines**:   originally available at https://github.com/NeuroanatomyAndConnectivity/pipelines. These pipelines had to be modified so they could run on our Biowulf environment. The modified version of the pipeline used in this work can be found at: https://github.com/nimh-sfim/lsd_pipelines_nih
+* **lemon_pipelines**:   originally available [here](https://github.com/NeuroanatomyAndConnectivity/pipelines). These pipelines had to be modified so they could run on our Biowulf environment. The modified version of the pipeline used in this work can be found at: https://github.com/nimh-sfim/lsd_pipelines_nih
 
-* **mipav 5.4.2_amd64**: you can download MIPAV from [here](https://mipav.cit.nih.gov/download.php). At the bottom of the page there is a section titled "Archived MIPAV Binary releases < 10.0.0". You can find the version we need there. 
+* **mipav Version 5.4.2_amd64**: you can download MIPAV from [here](https://mipav.cit.nih.gov/download.php). At the bottom of the page there is a section titled "Archived MIPAV Binary releases < 10.0.0". You can find the version we need there. 
 
 * **jist, jist-cruise, cbs tools for MIPAV**: you can download it from here [CBS Tools 3.0.8 + JIST-CRUISE 3.2 bundle](https://www.nitrc.org/frs/download.php/8478/CBSTools-bundle-3.0.8-160229.zip)
 
