@@ -6,7 +6,7 @@ To start working on this project, make sure you have downloaded the anatomical a
 
 * Behavioral data available [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/VMJ6NV)
 
-You will need to set the location of the data in ```notebooks\util\basics.py```. In particular make sure to provide the correct values to variables ```ORIG_FMRI_DIR``` and ```ORIG_BEHAV_DIR```.
+You will need to set the location of the data in [```basics.py```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/utils/basics.py#L10-L11). In particular make sure to provide the correct values to variables ```ORIG_FMRI_DIR``` and ```ORIG_BEHAV_DIR```.
 
 # STEP 1 - Obtain basic information about the dataset
  
