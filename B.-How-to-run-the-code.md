@@ -49,7 +49,7 @@ Once all anatomical pre-processing jobs are completed, you should check for erro
 
 # STEP 3 - Run Functional Pre-processing in rest scans
 
-1. Run all the cells in notebook ```S02_NC_run_func_preproc.CreateSwarm``` to generate a swarm file ```S02_NC_run_func_preproc.SWARM.sh```
+1. Run all the cells in notebook [```S02_NC_run_func_preproc.CreateSwarm```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S02_NC_run_func_preproc.CreateSwarm.ipynb) to generate a swarm file ```S02_NC_run_func_preproc.SWARM.sh```
 
 2. Submit the swarm file to the cluster
 
@@ -66,9 +66,21 @@ _"**Functional data.** The ﬁrst ﬁve volumes of each resting-state run were e
 
 > **NOTE**: Although we run the whole Mendes et al. functional pre-processing pipeline. We will gather its outputs following the last spatial transformation step (in bold above) and continue pre-processing with our own AFNI code. The reasons for this approach include: 1) computational efficiency, 2) performance of all nuisance regression in a single GLM step, 3) normalization of time-series to signal percent change. 
 
-# STEP 4. Transformation to MNI space
+> **NOTE**: Once all these jobs were concluded we checked the data and we observed that a few scans had not completed. A list of those scans and the reasons for incorrect completion is listed in [```resources/preprocessing_notes/NC_func_fail_list.csv```](https://github.com/nimh-sfim/fc_introspection/blob/main/resources/preprocessing_notes/NC_func_fail_list.csv)
 
-Notebook ```S04_Transform to MNI``` gathers the spatial transformation matrix to go from subject's original space into MNI space and applies them to both the motion correction version of each resting-state scan and also to its temporal mean. The notebook proceeds in three separate steps:
+# STEP 4. Motion QA
+
+In addition to checking the correct completion of the structural and functional pipelines, we also discarded scans based on excessive motion. In particular, for every volume with a relative motion above 0.2mm we marked as such volumes, the one before and the two subsequent as volumes to be censored in subsequent analyses. 
+
+Any scan that had 30% or more of the volumes marked as censored volumes was discarded from further analysis.
+
+The notebook that performs this motion QA is [```S03_QA_ExcessiveMotion```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S03_QA_ExcessiveMotion.ipynb).
+
+A list of scans removed from further analyses due to having excessive motion can be found in file [```resources/preprocessing_notes/NC_func_too_much_motion_list.csv```](https://github.com/nimh-sfim/fc_introspection/blob/main/resources/preprocessing_notes/NC_func_too_much_motion_list.csv)
+
+# STEP 5. Transformation to MNI space
+
+Notebook [```S04_Transform to MNI.CreateSwarm```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S04_TransformToMNI.CreateSwarm.ipynb) gathers the spatial transformation matrix to go from subject's original space into MNI space and applies them to both the motion correction version of each resting-state scan and also to its temporal mean. The notebook proceeds in three separate steps:
 
 1. [```S04_TransformToMNI.pass01.sh```](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S04_TransformToMNI.pass01.sh): Transform the motion corrected (and its mean) output by nipype to MNI space using ANTs (same command used in the original nypipe pipeline). The size of files in MNI is 2.1GB. Because of that, we perform two additional steps that help reduce file size
 
