@@ -12,11 +12,12 @@ You will need to set the location of the data in [```basics.py```](https://githu
  
 The first notebook in this project is [```S00_OrganizeData```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S00_OrganizeData.ipynb). This notebook will inspect the downloaded dataset and generate three outputs:
 
-* ```resources/data_info/NC_sbj_rest_and_snycq.txt```: List of subjects with resting data that has a completed SNYCQ dataset and save it to 
+* ```NC_withSNYCQ_subjects.txt```(https://github.com/nimh-sfim/fc_introspection/blob/main/resources/dataset_info/NC_withSNYCQ_subjects.txt): List of subjects with resting data that has a completed SNYCQ dataset and save it to 
 
-* ```resources/data_info/SNYCQ_Preproc.pkl```: Dataframe with all the responses to the SNYCQ. In this dataframe, rows corresponds to different runs and columns correspond to each of the SNYCQ questions.
+* ```SNYCQ_Preproc.pkl```: Dataframe with all the responses to the SNYCQ. In this dataframe, rows corresponds to different runs and columns correspond to each of the SNYCQ questions.
+> **NOTE:** To ensure this repo does not include any subject data, this framework gets written outside the directory structure of the repo. Make sure you created the target folder in advance.
 
-* ```resources/data_info/NC_anat_info.pkl```: Dataframe with information about when anatomical data was acquired for each subject (e.g., ses-01 or ses-02). This dataframe will be used in STEP02 to generate the correct calls to the structural pipelines.
+* [```NC_anat_info.csv```](https://github.com/nimh-sfim/fc_introspection/blob/main/resources/dataset_info/NC_anat_info.csv): Dataframe with information about when anatomical data was acquired for each subject (e.g., ses-01 or ses-02). This dataframe will be used in STEP02 to generate the correct calls to the structural pipelines.
 
 Runs all cells in this notebook, check the printed outputs and ensure the three primary output files are generated in the ```resources/data_info``` folder.
 
