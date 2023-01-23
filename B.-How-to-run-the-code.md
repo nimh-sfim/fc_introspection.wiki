@@ -104,12 +104,18 @@ Notebook [```S05_SegmentT1```](https://github.com/nimh-sfim/fc_introspection/blo
 
 The notebook creates a swarm file with one entry per subject. The exact call to 3dSeg can be found on bash script [```S05_SegmentT1.sh```](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S05_SegmentT1.sh#L40)
 
-# STEP 7. Nuissance Regression
+# STEP 7. Scaling and Nuissance Regression
 
-The last pre-processing step prior to extracting representative timeseries per ROI is the nuissance regression step. The notebook in charge of generating the swarm jobs to perform nuissance regression is [```S06_NuissanceRegression```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S06_NuissanceRegression.ipynb).  
+The last pre-processing steps prior to extracting representative timeseries per ROI are temporal scaling and nuissance regression. The notebook in charge of generating the swarm jobs to perform those steps is [```S06_NuissanceRegression```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S06_NuissanceRegression.ipynb).  
 
-The following regressors are used in this work:
+For scaling, we transform voxel-wise timeseries into signal percent change units. This is done [here](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L86-L97).
 
-* Bandpass Regressors [0.01 - 0.15 Hz]: those are generated [here](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L113).
-* Motion and 1st Derivative: those are generated [here](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L119-L120).
-* Slow Trends: we pass [polort = 3 to AFNI's 3dDeconvolve call].(https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L151).
+Regarding, nuissance regression, in this work we used the following regressors:
+
+* **Bandpass Regressors [0.01 - 0.15 Hz]**: those are generated [here](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L113).
+* **Motion and 1st Derivative**: those are generated [here](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L119-L120).
+* **Slow Trends**: we pass [polort = 3 to AFNI's 3dDeconvolve call](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L151).
+* **Physiological Noise**: for this we rely on the CompCorr method. We first [generate tissue specific masks](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L42-L84) and the [extract the first 5 PCA components](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L127-L136) within the tissue mask. It is this 5 components that represent the physiological noise regressors.
+
+Nuissance regression is accomplished using AFNI program ```3dTproject``` as shown [here](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L160-L167).
+
