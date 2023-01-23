@@ -78,6 +78,10 @@ The notebook that performs this motion QA is [```S03_QA_ExcessiveMotion```](http
 
 A list of scans removed from further analyses due to having excessive motion can be found in file [```resources/preprocessing_notes/NC_func_too_much_motion_list.csv```](https://github.com/nimh-sfim/fc_introspection/blob/main/resources/preprocessing_notes/NC_func_too_much_motion_list.csv)
 
+| Distribution of censored volumes per scan                             |
+|-----------------------------------------------------------------------|
+| [[/images/motion_censoring.png]] |
+
 # STEP 5. Transformation to MNI space
 
 Notebook [```S04_Transform to MNI.CreateSwarm```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S04_TransformToMNI.CreateSwarm.ipynb) gathers the spatial transformation matrix to go from subject's original space into MNI space and applies them to both the motion correction version of each resting-state scan and also to its temporal mean. The notebook proceeds in three separate steps:
