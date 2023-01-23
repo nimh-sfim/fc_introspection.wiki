@@ -10,9 +10,13 @@ To prepare this atlas for the project, please perform the following operations:
 
    > **NOTE**: Unless you are using a different version of the Schaefer Atlas, you can skip this step.
 
-2. Create a sub-folder for the 200 Schaefer Atlas named Schaefer2018_200Parcels_7Networks: (e.g., ```<DATA_DIR>/Atlases/Schaefer2018_200Parcels_7Networks```)
+4. Create a sub-folder for the 200 Schaefer Atlas:
+```bash
+cd ${ATLASES_DIR}
+mkdir ${ATLAS_NAME}
+```
 
-3. Copy the following files from their original location in CBIG repo (link above) to your local Schaefer Atlas folder:
+5. Copy the following files from their original location in CBIG repo (link above) to your local Schaefer Atlas folder:
 
 * ```stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/MNI/Schaefer2018_200Parcels_7Networks_order_FSLMNI152_2mm.nii.gz```
 * ```stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/MNI/freeview_lut/Schaefer2018_200Parcels_7Networks_order.txt```
