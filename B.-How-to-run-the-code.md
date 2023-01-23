@@ -94,3 +94,7 @@ Notebook [```S04_Transform to MNI.CreateSwarm```](https://github.com/nimh-sfim/f
 
 > **NOTE**: This step required manual intervention at two points. First, to correct the average whole-brain mask due to an extrusion in the right frontal region that is no brain. The corrected version is available in this repo as [```all_mean.mask.boxed.nii.gz```](https://github.com/nimh-sfim/fc_introspection/blob/main/extra_files/all_mean.mask.boxed.nii.gz). Second, we also manually generated a mask that shows the areas to likely contain the ventricles. The mask is in file [```all_mean.mask.CSF_region.boxed.nii.gz```](https://github.com/nimh-sfim/fc_introspection/blob/main/extra_files/all_mean.mask.CSF_region.boxed.nii.gz). This file will be generated later when creating the mask to extract CompCorr regressors.
 
+| Masks that required manual intervention                               |
+|-----------------------------------------------------------------------|
+| [[/images/manual_masks.png]] |
+
