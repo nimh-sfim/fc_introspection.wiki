@@ -10,7 +10,7 @@ You will need to set the location of the data in [```basics.py```](https://githu
 
 # STEP 1 - Obtain basic information about the dataset
  
-```S00_OrganizeData``` inspect the downloaded dataset and generate three outputs:
+The first notebook in this project is [```S00_OrganizeData```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S00_OrganizeData.ipynb). This notebook will inspect the downloaded dataset and generate three outputs:
 
 * ```resources/data_info/NC_sbj_rest_and_snycq.txt```: List of subjects with resting data that has a completed SNYCQ dataset and save it to 
 
