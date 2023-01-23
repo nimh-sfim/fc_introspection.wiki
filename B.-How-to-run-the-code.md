@@ -19,7 +19,7 @@ The first notebook in this project is [```S00_OrganizeData```](https://github.co
 
 * [```NC_anat_info.csv```](https://github.com/nimh-sfim/fc_introspection/blob/main/resources/dataset_info/NC_anat_info.csv): Dataframe with information about when anatomical data was acquired for each subject (e.g., ses-01 or ses-02). This dataframe will be used in STEP02 to generate the correct calls to the structural pipelines.
 
-Runs all cells in this notebook, check the printed outputs and ensure the three primary output files are generated in the ```resources/data_info``` folder.
+Runs all cells in this notebook, check the printed outputs and ensure the three primary output files are saved to disk.
 
 # STEP 2 - Run the structural pre-processing pipeline
 
@@ -30,7 +30,7 @@ mkdir /data/SFIMJGC_Introspec/pdn
 mkdir /data/SFIMJGC_Introspec/pdn/Freesurfer
 ```
 
-2. Run all the cells in notebook ```S01_NC_run_structural.CreateSwarm``` to generate a swarm file ```S01_NC_run_structural.SWARM.sh``` in the swarm folder.
+2. Run all the cells in notebook [```S01_NC_run_structural.CreateSwarm```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S01_NC_run_structural.CreateSwarm.ipynb) to generate a swarm file ```S01_NC_run_structural.SWARM.sh``` in the swarm folder. This swarm file will contain one call per subject to the structural pre-processing pipeline.
 
 3. Submit the swarm file to the cluster
 
@@ -45,7 +45,7 @@ swarm -f /data/SFIMJGC_Introspec/2023_fc_introspection/SwarmFiles.<your_user_nam
 
 _"**Structural data**. The background of the uniform T1-weighted image was removed using CBS Tools, and the masked image was used for cortical surface reconstruction using FreeSurfer’s full version of recon-all. A brain mask was created based on the FreeSurfer segmentation results. Diffeomorphic nonlinear registration as implemented in ANTs SyN algorithm was used to compute a spatial transformation between the individual’s T1-weighted image and the MNI152 1mm standard space. To remove identifying information from the structural MRI scans, a mask for defacing was created from the MP2RAGE images using CBS Tools. This mask was subsequently applied to all anatomical scans."_
 
-Once all anatomical pre-processing jobs are completed, you should check for errors. In our case, we found that anatomical preprocessing failed for 25 subjects due to reasons such as: hypersensitivity in white matter, errors in skull stripping, etc. A list of the subjects with errors can be found in ```reosources/preprocessing_notes/NC_struct_fail_list.csv```
+Once all anatomical pre-processing jobs are completed, you should check for errors. In our case, we found that anatomical preprocessing failed for 25 subjects due to reasons such as: hypersensitivity in white matter, errors in skull stripping, etc. A list of the subjects with errors can be found in [```resources/preprocessing_notes/NC_struct_fail_list.csv```](https://github.com/nimh-sfim/fc_introspection/blob/main/resources/preprocessing_notes/NC_struct_fail_list.csv)
 
 # STEP 3 - Run Functional Pre-processing in rest scans
 
