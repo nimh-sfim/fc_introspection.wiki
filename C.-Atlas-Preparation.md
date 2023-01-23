@@ -26,9 +26,4 @@ mkdir ${ATLAS_NAME}
 
 * [```Schaefer2018_200Parcels_7Networks_order_FSLMNI152_2mm.Centroid_RAS.csv```](https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/MNI/Centroid_coordinates/Schaefer2018_200Parcels_7Networks_order_FSLMNI152_2mm.Centroid_RAS.csv): information about each ROI centroid coordinates.
 
-6.
-
-
-4. Write down the path to the local Schaefer Atlas folder, as you will need it in Step 1 of "How to run this code" below.
-
-> NOTE: By following this naming convention, it should be easy to use other atlases 
+6. Add labels, correct the space tag and grid using the code in the first half of notebook ```S05_ExtractROIts```
