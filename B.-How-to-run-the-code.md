@@ -103,3 +103,13 @@ Notebook [```S04_Transform to MNI.CreateSwarm```](https://github.com/nimh-sfim/f
 Notebook [```S05_SegmentT1```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S05_SegmentT1.ipynb) will run AFNI's command 3dSeg on the MNI version of the T1 scan of each subject. This will generate probabilistic tissue maps that will be used later (STEP 7) to generate scan specific masks for GM, WM and ventricular compartments.
 
 The notebook creates a swarm file with one entry per subject. The exact call to 3dSeg can be found on bash script [```S05_SegmentT1.sh```](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S05_SegmentT1.sh#L40)
+
+# STEP 7. Nuissance Regression
+
+The last pre-processing step prior to extracting representative timeseries per ROI is the nuissance regression step. The notebook in charge of generating the swarm jobs to perform nuissance regression is [```S06_NuissanceRegression```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S06_NuissanceRegression.ipynb).  
+
+The following regressors are used in this work:
+
+* Bandpass Regressors [0.01 - 0.15 Hz]: those are generated [here](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L113).
+* Motion and 1st Derivative: those are generated [here](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L119-L120).
+* Slow Trends: we pass [polort = 3 to AFNI's 3dDeconvolve call].(https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L151).
