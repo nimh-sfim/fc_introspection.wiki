@@ -2,8 +2,6 @@ This wiki contains information about:
 
 [[A. Installation]]
 
-[[B. How to run the code]]
-
 [[B. fMRI/Anat Data Pre-processing]]
 
 [[C. Atlas Preparation]]
