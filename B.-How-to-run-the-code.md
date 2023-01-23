@@ -119,3 +119,6 @@ Regarding, nuissance regression, in this work we used the following regressors:
 
 Nuissance regression is accomplished using AFNI program ```3dTproject``` as shown [here](https://github.com/nimh-sfim/fc_introspection/blob/main/bash/S06_NuissanceRegression.sh#L160-L167).
 
+| Example of mask and traces associated with the CompCorr/Physio regression |
+|---------------------------------------------------------------------------|
+| [[/images/compcorr_regressors_sample.png]]
