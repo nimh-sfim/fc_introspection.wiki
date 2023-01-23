@@ -69,7 +69,7 @@ _"**Functional data.** The ﬁrst ﬁve volumes of each resting-state run were e
 
 Notebook ```S04_Transform to MNI``` gathers the spatial transformation matrix to go from subject's original space into MNI space and applies them to both the motion correction version of each resting-state scan and also to its temporal mean. The notebook proceeds in three separate steps:
 
-1. [S04_TransformToMNI.pass01.sh](../code/bash/S04_TransformToMNI.pass01.sh): Transform the motion corrected (and its mean) output by nipype to MNI space using ANTs (same command used in the original nypipe pipeline). The size of files in MNI is 2.1GB. Because of that, we perform two additional steps that help reduce file size
+1. [```S04_TransformToMNI.pass01.sh```](../bash/S04_TransformToMNI.pass01.sh): Transform the motion corrected (and its mean) output by nipype to MNI space using ANTs (same command used in the original nypipe pipeline). The size of files in MNI is 2.1GB. Because of that, we perform two additional steps that help reduce file size
 
 2. Compute a common grid in MNI space that will include everybody's skull stripped data, but no boundary of zeros around it. As part of this step there are two manual interventions. First, we manually correct the group average intra-cranial mask to remove some extra 1's in right frontal cortex left by AFNI's ```3dAutomask```. Second, we manually generated a rough CSF mask that we use later to remove non-ventricular CSF voxels when generating a mark for obtaining CompCorr regressors.
 
