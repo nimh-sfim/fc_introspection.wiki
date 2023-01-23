@@ -8,7 +8,7 @@ To prepare this atlas for the project, please perform the following operations:
 
 3. Assign the name of the atlas (Schaefer2018_200Parcels_7Networks) to the [```ATLAS_NAME``` variable in ```basics.py```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/utils/basics.py#L37).
 
-> **NOTE**: Unless you are using a different version of the Schaefer Atlas, you can skip this step.
+   > **NOTE**: Unless you are using a different version of the Schaefer Atlas, you can skip this step.
 
 2. Create a sub-folder for the 200 Schaefer Atlas named Schaefer2018_200Parcels_7Networks: (e.g., ```<DATA_DIR>/Atlases/Schaefer2018_200Parcels_7Networks```)
 
