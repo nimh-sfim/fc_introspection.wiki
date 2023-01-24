@@ -8,7 +8,7 @@ Description of all the packages/software needed to run this code.
 
 Description of all notebooks and bash scripts involved in the pre-processing of the anatomical and functional scans. This section also includes information about which scans were discarded during pre-processing.
 
-[[C. Atlas Preparation & FC Computation]]
+[[C. Atlas Preparation and FC Computation]]
 
 Description of how to prepare the 200 Schaefer atlas for this project and how to compute static functional connectivity matrices per scan.
 
