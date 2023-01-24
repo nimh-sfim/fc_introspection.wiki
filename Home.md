@@ -4,7 +4,7 @@ This wiki contains information about:
 
 Description of all the packages/software needed to run this code.
 
-[[B. fMRI/Anat Data Pre-processing]]
+[[B. Anat and Functional Pre-processing]]
 
 Description of all notebooks and bash scripts involved in the pre-processing of the anatomical and functional scans. This section also includes information about which scans were discarded during pre-processing.
 
