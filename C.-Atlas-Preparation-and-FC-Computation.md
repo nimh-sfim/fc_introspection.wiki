@@ -1,3 +1,5 @@
+# 1. Atlas Preparation
+
 This project uses the 200 ROI version of the Schaefer Atlas sorted according to the 7 Yeo Networks. This atlas is publicly available [here](https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal).
 
 To prepare this atlas for the project, please perform the following operations:
@@ -27,3 +29,5 @@ mkdir ${ATLAS_NAME}
 * [```Schaefer2018_200Parcels_7Networks_order_FSLMNI152_2mm.Centroid_RAS.csv```](https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/MNI/Centroid_coordinates/Schaefer2018_200Parcels_7Networks_order_FSLMNI152_2mm.Centroid_RAS.csv): information about each ROI centroid coordinates.
 
 6. Once those files are available, we will still need to perform the following operations on the publicly available atlas files. In particular, we need to: 1) bring the atlas to the common grid of all pre-processed scans, 2) generate a label table so AFNI can correctly recognize this file as an atlas, 3) remove limbic areas with incomplete coverage, 4) re-compute ROI IDs following the removal of limbic regions. All these operations are performed in section 1 of notebook [```S07_ExtractROIts```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S07_ExtractROIts.ipynb)
+
+2. Compute FC matrices
