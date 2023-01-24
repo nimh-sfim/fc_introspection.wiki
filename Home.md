@@ -2,14 +2,18 @@ This wiki contains information about:
 
 [[A. Installation]]
 
+Description of all the packages/software needed to run this code.
+
 [[B. fMRI/Anat Data Pre-processing]]
 
-[[C. Atlas Preparation]]
+Description of all notebooks and bash scripts involved in the pre-processing of the anatomical and functional scans. This section also includes information about which scans were discarded during pre-processing.
 
-[[D. Create Static FC Matrices]]
+[[C. Atlas Preparation | FC Computation]]
 
-[[C. SNYCQ Analysis]]
+Description of how to prepare the 200 Schaefer atlas for this project and how to compute static functional connectivity matrices per scan.
 
-[[D. Online resources related to the project]]
+[[D. SNYCQ Analysis]]
 
-[[E. Project Notes]]
+[[E. Online resources related to the project]]
+
+[[F. Project Notes]]
