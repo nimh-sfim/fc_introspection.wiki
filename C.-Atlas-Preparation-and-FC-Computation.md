@@ -31,3 +31,5 @@ mkdir ${ATLAS_NAME}
 6. Once those files are available, we will still need to perform the following operations on the publicly available atlas files. In particular, we need to: 1) bring the atlas to the common grid of all pre-processed scans, 2) generate a label table so AFNI can correctly recognize this file as an atlas, 3) remove limbic areas with incomplete coverage, 4) re-compute ROI IDs following the removal of limbic regions. All these operations are performed in section 1 of notebook [```S07_ExtractROIts```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S07_ExtractROIts.ipynb)
 
 # 2. Compute FC matrices
+
+Once the final atlas files are ready, we then create a series of swarm jobs that will use AFNI program 3dCorrNet to both extract representative timeseries per ROI and to compute static FC connectivity matrices per scan. This is all done on Section 2 of notebook [```S07_ExtractROIts```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S07_ExtractROIts.ipynb#2.-Extract-Representative-ROI-Timeseries)
