@@ -4,7 +4,7 @@ Once FC matrices for all scans were available, we spent some time looking at the
 
 2. We explored all the matrices either in the form of a video that shows them one after the other or by plotting them in the form of a carpet plot. We did this with different sorting schemes, including: correlation to the mean, covariance with the mean, cosine distance to the mean, correlation distance to the mean, and euclidean distance to the mean.
 
-The notebook that contains the code used for these explorative analyses is ```S08_ExploreFCmatrices```(https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S08_ExploreFCmatrices.ipynb). This notebook will not only plot figures on the notebook itself but also launch two different dashboards:
+The notebook that contains the code used for these explorative analyses is [```S08_ExploreFCmatrices```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S08_ExploreFCmatrices.ipynb). This notebook will not only plot figures on the notebook itself but also launch two different dashboards:
 
 a) Carpet Plot dashboard: allows us to explore the whole sample in this form
 
