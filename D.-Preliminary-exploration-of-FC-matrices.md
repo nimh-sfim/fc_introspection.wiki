@@ -6,8 +6,16 @@ Once FC matrices for all scans were available, we spent some time looking at the
 
 The notebook that contains the code used for these explorative analyses is [```S08_ExploreFCmatrices```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S08_ExploreFCmatrices.ipynb). This notebook will not only plot figures on the notebook itself but also launch two different dashboards:
 
-a) Carpet Plot dashboard: allows us to explore the whole sample in this form
+a) Carpet Plot dashboard: allows us to explore the whole sample in this form.
+
+|           Carpet Plot Dashboard           |
+|-------------------------------------------|
+| [[/images/fcexploration_dashboard01.png]] |
 
 b) Video Player dashboard: allows us to explore the whole sample by plotting each scan FC matrix in succession.
+
+|          Video Player Dashboard           |
+|-------------------------------------------|
+| [[/images/fcexploration_dashboard02.png]] |
 
 Both dashboard contain controls for selecting sorting the sorting scheme.
