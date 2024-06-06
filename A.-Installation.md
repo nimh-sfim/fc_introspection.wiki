@@ -85,23 +85,23 @@ In this project we use two different environments. This is mostly becuase some r
 
 |      Notebook            |           Environment                    | Comments                                         |
 |--------------------------|------------------------------------------|--------------------------------------------------|
-| S00_OrganizeData         |  py3.10 2023b                            | Most common environment                          |
-| S01_NC_run_structural.CreateSwarm         |  py3.10 2023b           |                                                  |
-| S02_NC_run_func_preproc.CreateSwarm       |  py3.10 2023b           |                                                  |
-| S03_QA_ExcessiveMotion                    |  py3.10 2023b           |                                                  |
-| S04_TransformToMNI.CreateSwarm            |  py3.10 2023b           |                                                  |
-| S05_SegmentT1                             |  py3.10 2023b           |                                                  |
-| S06_NuissanceRegression                   |  py3.10 2023b           |                                                  |
-| S07_PrepareAtlases_400                    |  py3.10 2023            | Needs pandas < 2.0.0 becuase of pd.append()      |
-| S08_Extract_ROI_ts                        |  py3.10 2023b           |                                                  |
-| S09_ExploreFCmatrices_Schaefer_AAL2       |  py3.10 2023b           |                                                  |
-| S10_SNYCQ_Exploration                     |  py3.10 2023b           |                                                  |
-| S11_SNYCQ_sbcNNMF_Hyperparameters         |  py3.10 2023            | has scikit_posthocs,nbformat and plotly          |
-| S12_SNYCQ_Clustering_Confounds            |  py3.10 2023b           |                                                  |
-| S13_NBSprepape_BasicAndSbjAware           |  py3.10 2023b           |                                                  |
-| S14_PostNBS_PlotFCdiffs                   |  py3.10 2023b           |                                                  |
-| S15_NBS_Literature_Search_Results         |  py3.10 2023b           |                                                  |
-| S16a_CPM_subject_aware.CreateSwarm        |  py3.10 2023b           |                                                  |
-| S17_CPM_View_PredictionResults            |  py3.10 2023            | Needs pandas < 2.0.0, statsmodels                |
-| S18_CPM_Dashboard                         |  py3.10 2023            | For compatibility with S17                       |
-| S19_CPM_Literature_Comparison             |  py3.10 2023            | For compatibility with S17                       |
+| S00_OrganizeData         |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)                           | Most common environment                          |
+| S01_NC_run_structural.CreateSwarm         |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S02_NC_run_func_preproc.CreateSwarm       |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S03_QA_ExcessiveMotion                    |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S04_TransformToMNI.CreateSwarm            |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S05_SegmentT1                             |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S06_NuissanceRegression                   |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)          |                                                  |
+| S07_PrepareAtlases_400                    |  [fc_introspection_2023_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023_py310.yml)             | Needs pandas < 2.0.0 becuase of pd.append()      |
+| S08_Extract_ROI_ts                        |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S09_ExploreFCmatrices_Schaefer_AAL2       |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S10_SNYCQ_Exploration                     |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S11_SNYCQ_sbcNNMF_Hyperparameters         |  [fc_introspection_2023_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023_py310.yml)            | has scikit_posthocs,nbformat and plotly          |
+| S12_SNYCQ_Clustering_Confounds            |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S13_NBSprepape_BasicAndSbjAware           |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S14_PostNBS_PlotFCdiffs                   |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S15_NBS_Literature_Search_Results         |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S16a_CPM_subject_aware.CreateSwarm        |  [fc_introspection_2023b_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023b_py310.yml)            |                                                  |
+| S17_CPM_View_PredictionResults            |  [fc_introspection_2023_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023_py310.yml)            | Needs pandas < 2.0.0, statsmodels                |
+| S18_CPM_Dashboard                         |  [fc_introspection_2023_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023_py310.yml)            | For compatibility with S17                       |
+| S19_CPM_Literature_Comparison             |  [fc_introspection_2023_py310.yml](https://github.com/nimh-sfim/fc_introspection/blob/main/envs/fc_introspection_2023_py310.yml)            | For compatibility with S17                       |
