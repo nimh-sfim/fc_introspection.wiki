@@ -23,7 +23,3 @@ The second question we try to answer in this work is whether systematic differen
 [[F. Connectome Predictive Modeling]]
 
 The third question we address here is what aspects of in-scanner experience if any, can be predicted from resting-state FC matrices. To do this, we rely on the [Connectome Predictive Modeling](https://www.nature.com/articles/nprot.2016.178) Framework.
-
-[[H. Online resources related to the project]]
-
-[[I. Project Notes]]
