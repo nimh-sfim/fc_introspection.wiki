@@ -6,9 +6,9 @@ The notebooks involved in this part of the analyses are:
 
 Once you run this notebook you need to:
 
-    1.1. Run NBS for the different contrasts, as instructed in the notebook. Do not forget to save the models.
+1.1. Run NBS for the different contrasts, as instructed in the notebook. Do not forget to save the models.
 
-    1.2. Run the ```matlab/NBS2BrainViewer.m``` script to transform the models from .mat to .txt so that the following notebooks can read them. This might change in the future, as we could also loads the models back into python using the loadmat functions from scipy.
+1.2. Run the ```matlab/NBS2BrainViewer.m``` script to transform the models from .mat to .txt so that the following notebooks can read them. This might change in the future, as we could also loads the models back into python using the loadmat functions from scipy.
 
 2. [```S14_PostNBS_PlotFCdiffs```](https://github.com/nimh-sfim/fc_introspection/tree/main/notebooks/S14_PostNBS_PlotFCdiffs.ipynb): we use this notebook to explore the NBS models. This notebook can generate Circos plots and the network-level summary matrices presented in the figures.
 
