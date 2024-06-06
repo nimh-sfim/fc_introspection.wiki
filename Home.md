@@ -16,11 +16,9 @@ Description of how to prepare the 200 Schaefer atlas for this project and how to
 
 We now move to the analysis of the introspective data that accompanies the resting-state scans. First, we explored the data in its original form. Next, we brought it into a 2D space using non-negative matrix factorization. Finally, we created group of scans based on this lower dimensional representation.
 
-[[E. SNYCQ Analysis]]
-
-We now move to the analysis of the introspective data that accompanies the resting-state scans. First, we explored the data in its original form. Next, we brought it into a 2D space using non-negative matrix factorization. Finally, we created group of scans based on this lower dimensional representation.
-
 [[F. Statistical Differences in FC across groups]]
+
+The second question we try to answer in this work is whether systematic differences in in-scanner thought patterns can yield significant differneces in FC. To do this, we rely on [Network-based Statistics](https://www.sciencedirect.com/science/article/pii/S1053811910008852?via%3Dihub) as implemented in the [NBS toolbox](https://www.nitrc.org/projects/nbs/).
 
 [[G. Prediction of Introspective Reports ]]
 
