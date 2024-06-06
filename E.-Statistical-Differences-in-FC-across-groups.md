@@ -12,6 +12,6 @@ Once you run this notebook you need to:
 
 2. [```S14_PostNBS_PlotFCdiffs```](https://github.com/nimh-sfim/fc_introspection/tree/main/notebooks/S14_PostNBS_PlotFCdiffs.ipynb): we use this notebook to explore the NBS models. This notebook can generate Circos plots and the network-level summary matrices presented in the figures.
 
-3. [```CONN_NBS_IndividualContrast_onBrain````](https://github.com/nimh-sfim/fc_introspection/tree/main/matlab/CONN_NBS_IndividualContrast_onBrain.m): this MATLAB script used CONN to generate Glass Brain views of the connections surviving the NBS contrast.
+3. [```CONN_NBS_IndividualContrast_onBrain```](https://github.com/nimh-sfim/fc_introspection/tree/main/matlab/CONN_NBS_IndividualContrast_onBrain.m): this MATLAB script used CONN to generate Glass Brain views of the connections surviving the NBS contrast.
 
 4. [```S15_NBS_Literature_Search_Results```](https://github.com/nimh-sfim/fc_introspection/tree/main/notebooks/S15_NBS_Literature_Search_Results.ipynb): this notebook creates the boxplots that we use to compare our NBS results to those from prior literature.
