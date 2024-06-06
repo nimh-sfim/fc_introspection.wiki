@@ -82,7 +82,7 @@ cd /data/SFIMJGC_Introspec/2023_fc_introspection/code/
 
 In this project we use two different environments. This is mostly becuase some required packages have not yet been updated to work with pandas >=2.0.0. The table below list the environment we used for each notebook, and some differences in packages.
 
-|--------------------------|------------------------------------------|--------------------------------------------------|
+
 |      Notebook            |           Environment                    | Comments                                         |
 |--------------------------|------------------------------------------|--------------------------------------------------|
 | S00_OrganizeData         |  py3.10 2023b                            | Most common environment                          |
@@ -105,6 +105,3 @@ In this project we use two different environments. This is mostly becuase some r
 | S17_CPM_View_PredictionResults            |  py3.10 2023            | Needs pandas < 2.0.0, statsmodels                |
 | S18_CPM_Dashboard                         |  py3.10 2023            | For compatibility with S17                       |
 | S19_CPM_Literature_Comparison             |  py3.10 2023            | For compatibility with S17                       |
-|--------------------------|------------------------------------------|--------------------------------------------------|
-
-[Add info here]
