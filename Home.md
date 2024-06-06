@@ -12,9 +12,9 @@ Description of all notebooks and bash scripts involved in the pre-processing of 
 
 Description of how to prepare the 200 Schaefer atlas for this project and how to compute static functional connectivity matrices per scan.
 
-[[D. Preliminary exploration of FC matrices]]
+[[D. Exploration and Analysis of Experiential Data]]
 
-Before any further analyses, we spent some time looking at the FC matrices to get a better understanding of the variability present in the sample.
+We now move to the analysis of the introspective data that accompanies the resting-state scans. First, we explored the data in its original form. Next, we brought it into a 2D space using non-negative matrix factorization. Finally, we created group of scans based on this lower dimensional representation.
 
 [[E. SNYCQ Analysis]]
 
