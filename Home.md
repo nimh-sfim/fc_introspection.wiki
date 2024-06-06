@@ -20,7 +20,9 @@ We now move to the analysis of the introspective data that accompanies the resti
 
 The second question we try to answer in this work is whether systematic differences in in-scanner thought patterns can yield significant differneces in FC. To do this, we rely on [Network-based Statistics](https://www.sciencedirect.com/science/article/pii/S1053811910008852?via%3Dihub) as implemented in the [NBS toolbox](https://www.nitrc.org/projects/nbs/).
 
-[[G. Prediction of Introspective Reports ]]
+[[F. Connectome Predictive Modeling]]
+
+The third question we address here is what aspects of in-scanner experience if any, can be predicted from resting-state FC matrices. To do this, we rely on the [Connectome Predictive Modeling](https://www.nature.com/articles/nprot.2016.178) Framework.
 
 [[H. Online resources related to the project]]
 
