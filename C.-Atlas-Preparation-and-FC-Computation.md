@@ -2,7 +2,7 @@
 
 This project uses the 400 ROI version of the Schaefer Atlas sorted according to the 7 Yeo Networks. This atlas is publicly available [here](https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal). Becuase this atlas does not include subcortical regions, we rely on the AAL atlas to obtain regions of interest for subcortical structures.
 
-The preparation of this atlas for this project takes place in notebook [```S07_PrepareAtlases_400```]((https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S07_PrepareAtlases_400.ipynb). Here we provide some instructions on how to proceed, but for additional details on atlas preparation please check that notebook.
+The preparation of this atlas for this project takes place in notebook [```S07_PrepareAtlases_400```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S07_PrepareAtlases_400.ipynb). Here we provide some instructions on how to proceed, but for additional details on atlas preparation please check that notebook.
 
 To start, please do as follows:
 
@@ -46,4 +46,4 @@ Once you complete steps 1 - 8, go to ```S07_PrepareAtlases_400``` and continue t
 
 # 2. Extraction of ROI representative timeseries
 
-At this point we have our data fully pre-processed and an atlas ready to use. The next step is to extract represenative timeseries per ROI/scan. This is accomplished via the [```S08_Extract_ROI_ts```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/utils/S08_Extract_ROI_ts.ipynb) notebook, which relies on AFNI program ```3dNetCorr```(https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dNetCorr.html) to do so.
+At this point we have our data fully pre-processed and an atlas ready to use. The next step is to extract represenative timeseries per ROI/scan. This is accomplished via the [```S08_Extract_ROI_ts```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S08_Extract_ROI_ts.ipynb) notebook, which relies on AFNI program [```3dNetCorr```](https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dNetCorr.html) to do so.
