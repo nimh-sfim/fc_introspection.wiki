@@ -10,7 +10,7 @@ Description of all notebooks and bash scripts involved in the pre-processing of 
 
 [[C. Atlas Preparation and FC Computation]]
 
-Description of how to prepare the 200 Schaefer atlas for this project and how to compute static functional connectivity matrices per scan.
+Description of how to prepare the 400 Schaefer atlas for this project and how to compute static functional connectivity matrices per scan.
 
 [[D. Exploration and Analysis of Experiential Data]]
 
