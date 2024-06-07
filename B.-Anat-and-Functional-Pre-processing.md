@@ -39,7 +39,7 @@ swarm -f /data/SFIMJGC_Introspec/2023_fc_introspection/SwarmFiles.<your_user_nam
       --logdir /data/SFIMJGC_Introspec/2023_fc_introspection/Logs.<your_user_name>/S01_NC_run_structural.logs
 ```
 
-> NOTE: As part of this pipeline there is a call to Freesurfer recon-all, and to ANTs registration. This means that this step can take approx. 9 hours to run on each subject. Sit relax, and pick your favorite book or paper to read.
+> NOTE: As part of this pipeline there is a call to Freesurfer recon-all, and to ANTs registration. This means that this step can take approx. 9 hours to run on each subject. Sit, relax, and pick your favorite book or paper to read.
 
 **Description of the structural pre-processing as in Mendes et al. 2009:**
 
