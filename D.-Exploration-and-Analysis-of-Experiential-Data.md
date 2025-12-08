@@ -1,6 +1,6 @@
 This page of the wiki will provide some details regarding the notebooks that analyze the experiential data first, independently of any fMRI data. There are three notebooks involved in this process:
 
-1. [```S10_SNYCQ_Exploration```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S10_SNYCQ_Exploration.ipynb): this notebook does a first exploratory look at the data
+1. [```S10_Experiential_Data_TSNE_Clustering```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S10_Experiential_Data_TSNE_Clustering.ipynb): this notebook does a first exploratory look at the data, and generates some of the panels in Figure 1.
 
 2. [```S11_SNYCQ_sbcNNMF_Hyperparameters```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S11_SNYCQ_sbcNNMF_Hyperparameters.ipynb): this notebook calculates optimal hyper-parameters for the application of the IFQF to the experiential data.
 
