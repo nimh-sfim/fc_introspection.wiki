@@ -12,4 +12,8 @@ This page of the wiki will provide some details regarding the notebooks that ana
 |-------------------------------------|------------------------|----------|
 | [[/images/Figure2_Panel_a.png]] | [[/images/Figure2_Panel_b.png]]  | [[/images/Figure2_Panel_c.png]] |
 
-3. [```S12_SNYCQ_Clustering_Confounds```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S12_SNYCQ_Clustering_Confounds.ipynb): this notebook performs tha agglomerative clustering on the low dimensional representation of the data, does computations to answer the first experimental question described in the manuscript, and also creates the figures and does the stats to see if there were any differences in terms of motion, wakefulness, etc. across clusters.
+3. [```S12_Experiential_ICQF```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S12_SNYCQ_Clustering_Confounds.ipynb): This notebook applies the ICQF algorithm to the experiential data to compute the two latent dimensions of thought (TP1 and TP2). It creates some of the panels in Figure 1 and Supplementary Figure 4.
+
+| ICQF View of Experiential Data     | TP1 to SNYCQ Relationship                        | TP2 to SNYCQ Relationship | 
+|-------------------------------------|------------------------|----------|
+| [[/images/Figure1_Panel_c.png]] | [[/images/Figure1_Panel_d.png]]  | [[/images/Figure1_Panel_e.png]] |
