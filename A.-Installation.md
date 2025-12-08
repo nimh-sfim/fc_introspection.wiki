@@ -14,6 +14,8 @@
 
 * **ANTs**: version 2.2.0
 
+* **ICQF**: download and install following at https://github.com/jefferykclam/ICQF
+
 # MIPAV & JIST Plugins 
 
 ## 1. Install MIPAV
