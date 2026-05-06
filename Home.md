@@ -4,26 +4,30 @@ This wiki contains information about:
 
 Description of all the packages/software needed to run this code.
 
-[[B. Anat and Functional Pre-processing]]
+[[B. Dataset]]
+
+Brief description of the dataset used in this work
+
+[[C. Anat and Functional Pre-processing]]
 
 Description of all notebooks and bash scripts involved in the pre-processing of the anatomical and functional scans. This section also includes information about which scans were discarded during pre-processing.
 
-[[C. Atlas Preparation and FC Computation]]
+[[D. Atlas Preparation and FC Computation]]
 
 Description of how to prepare the 400 Schaefer atlas for this project and how to compute static functional connectivity matrices per scan.
 
-[[D. Exploration and Analysis of Experiential Data]]
+[[E. Exploration and Analysis of Experiential Data]]
 
 We now move to the analysis of the introspective data that accompanies the resting-state scans. First, we explored the data in its original form. Next, we brought it into a 2D space using non-negative matrix factorization. Finally, we created group of scans based on this lower dimensional representation.
 
-[[E. Statistical Differences in FC across groups]]
+[[F. Statistical Differences in FC across groups]]
 
 The second question we try to answer in this work is whether systematic differences in in-scanner thought patterns can yield significant differneces in FC. To do this, we rely on [Network-based Statistics](https://www.sciencedirect.com/science/article/pii/S1053811910008852?via%3Dihub) as implemented in the [NBS toolbox](https://www.nitrc.org/projects/nbs/).
 
-[[F. Connectome Predictive Modeling]]
+[[G. Connectome Predictive Modeling]]
 
 The third question we address here is what aspects of in-scanner experience if any, can be predicted from resting-state FC matrices. To do this, we rely on the [Connectome Predictive Modeling](https://www.nature.com/articles/nprot.2016.178) Framework.
 
-[[G. Relationship to Everyday Traits]]
+[[H. Relationship to Everyday Traits]]
 
 Once we answer the three key questions, we did some additional analyses to see whether everyday dispositional traits could explain our observations. For this, we analyze data from 21 behavioral surveys administered outside the scanner.
