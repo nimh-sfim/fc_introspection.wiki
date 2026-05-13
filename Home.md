@@ -31,3 +31,8 @@ The third question we address here is what aspects of in-scanner experience if a
 [[H. Relationship to Everyday Traits]]
 
 Once we answer the three key questions, we did some additional analyses to see whether everyday dispositional traits could explain our observations. For this, we analyze data from 21 behavioral surveys administered outside the scanner.
+
+[[I. Project Structure ]]
+
+This page contains a couple of tables that might help navigate the contents of the repo in a bit more organized way... at least that is the hope :)
+
