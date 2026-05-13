@@ -1,6 +1,6 @@
 This page of the wiki will provide some details regarding the notebooks that analyze the experiential data first, independently of any fMRI data. There are three notebooks involved in this process:
 
-1. [```S10_Experiential_Data_TSNE_Clustering```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S10_Experiential_Data_TSNE_Clustering.ipynb): this notebook does a first exploratory look at the data, and generates some of the panels in Figure 1.
+1. [```S10_SNYCQ_TSNE_Clustering```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S10_Experiential_Data_TSNE_Clustering.ipynb): this notebook does a first exploratory look at the data, and generates some of the panels in Figure 1.
 
 | Relationship between SNYCQ items     | Radar Plot                        | T-SNE View | 
 |-------------------------------------|------------------------|----------|
@@ -12,7 +12,7 @@ This page of the wiki will provide some details regarding the notebooks that ana
 |-------------------------------------|------------------------|----------|
 | [[/images/Figure2_Panel_a.png]] | [[/images/Figure2_Panel_b.png]]  | [[/images/Figure2_Panel_c.png]] |
 
-3. [```S12_Experiential_ICQF```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S12_SNYCQ_Clustering_Confounds.ipynb): This notebook applies the ICQF algorithm to the experiential data to compute the two latent dimensions of thought (TP1 and TP2). It creates some of the panels in Figure 1 and Supplementary Figure 4.
+3. [```S12_SNYCQ_ICQF```](https://github.com/nimh-sfim/fc_introspection/blob/main/notebooks/S12_SNYCQ_Clustering_Confounds.ipynb): This notebook applies the ICQF algorithm to the experiential data to compute the two latent dimensions of thought (TP1 and TP2). It creates some of the panels in Figure 1 and Supplementary Figure 4.
 
 | ICQF View of Experiential Data     | TP1 to SNYCQ Relationship                        | TP2 to SNYCQ Relationship | 
 |-------------------------------------|------------------------|----------|
