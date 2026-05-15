@@ -1,3 +1,5 @@
+# Folder Structure and Files Descriptions
+
 This table provides some basic information regarding data organization in this project
 
 The primary directory structure is:
@@ -74,3 +76,17 @@ Here is a list of key intermediate products (i.e., files) and a short descriptio
 | `{ATLAS}_BrainNet_Nodes.node` | ROI Coordinates and Labels in BrainNet format (not used in final version) |
 | `{ATLAS}_NBS_Node_Coordinates.txt` | ROI Coordinates in NBS format |
 | `{ATLAS}_NBS_Node_Labels.txt` | ROI Labels in NBS format |
+
+### `resources/cpm`
+| File | Description |
+|------| ----------- |
+| `behav_data.csv` | Prediction targets ready for CPM |
+| `confounds.csv` | Motion estimates to be used as confounds by CPM |
+| `cpm_predictions_summary-subject_aware-conf_residualized-pearson.pkl` | Group-level summary statistics for subject-level cross validation CPM  |
+| `fc_data_Schaefer2018_400Parcels_7Networks_AAL2.csv` | FC matrices for all scans ready for input to CPM |
+| `null-Schaefer2018_400Parcels_7Networks_AAL2-basic-conf_residualized-pearson_sum.pkl` | Predicted values and resultsing models for 10,000 null permulations (scan-level cross-validation CPM) |
+| `null-Schaefer2018_400Parcels_7Networks_AAL2-subject_aware-conf_residualized-pearson_sum.pkl` | Predicted values and resultsing models for 10,000 null permulations (subject-level cross-validation CPM) |
+| `eal-Schaefer2018_400Parcels_7Networks_AAL2-basic-conf_residualized-pearson_sum.pkl` | Predicted values and resultsing models for 100 real permulations (scan-level cross-validation CPM) |
+| `real-Schaefer2018_400Parcels_7Networks_AAL2-subject_aware-conf_residualized-pearson_sum.pkl` | Predicted values and resultsing models for 100 real permulations (subject-level cross-validation CPM) |
+| `subject_aware_final_avg_accuracies.csv` | Final accuracy values for use in dashboard (subject-level cross-validation) |
+| `CPM_{TARGET}_matrix.txt` | Final CPM model for a given prediction target |
