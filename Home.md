@@ -36,3 +36,7 @@ Once we answer the three key questions, we did some additional analyses to see w
 
 This page contains a couple of tables that might help navigate the contents of the repo in a bit more organized way... at least that is the hope :)
 
+[[J. Inputs/Outputs Per Notebook ]]
+
+Here we list the primary inputs and outputs for each Notebook
+
